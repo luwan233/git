@@ -3,3 +3,5 @@ apple
 pear
 watermelon
 peach
+pineapple
+grape
